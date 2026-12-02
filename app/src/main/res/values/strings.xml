@@ -168,6 +168,7 @@
     <string name="crimson_pro">Crimson Pro</string>
     <string name="noto_sans">Noto Sans</string>
     <string name="jetbrains_mono">JetBrains Mono</string>
+    <string name="openmono">OpenMono</string>
     <string name="calendar">Calendar</string>
     <string name="calendar_permission_needed">Calendar permission needed — allow it in Settings → Apps → navidroid → Permissions</string>
     <string name="calendar_in">in %1$s</string>

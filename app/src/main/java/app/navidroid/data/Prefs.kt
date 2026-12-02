@@ -170,7 +170,7 @@ class Prefs(context: Context) {
         set(value) = prefs.edit { putFloat(TEXT_SIZE_SCALE, value).apply() }
 
     var fontSelection: Int
-        get() = prefs.getInt(FONT_SELECTION, 5)
+        get() = prefs.getInt(FONT_SELECTION, Constants.Font.OPENMONO)
         set(value) = prefs.edit { putInt(FONT_SELECTION, value).apply() }
 
     var customFontPath: String?

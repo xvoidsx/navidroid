@@ -67,6 +67,7 @@ object Constants {
         const val CRIMSONPRO = 4
         const val NOTOSANS = 5
         const val JETBRAINSMONO = 6
+        const val OPENMONO = 7
     }
 
     object CharacterIndicator {

@@ -947,9 +947,19 @@
                             style="@style/TextSmallBold"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
+                            android:layout_marginEnd="24dp"
                             android:gravity="center"
                             android:paddingVertical="6dp"
                             android:text="@string/jetbrains_mono" />
+
+                        <TextView
+                            android:id="@+id/fontOpenMono"
+                            style="@style/TextSmallBold"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:paddingVertical="6dp"
+                            android:text="@string/openmono" />
 </LinearLayout>
                     </LinearLayout>
 

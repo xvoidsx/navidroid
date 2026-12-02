@@ -125,6 +125,10 @@
         <item name="appFont">@font/jetbrainsmono</item>
     </style>
 
+    <style name="AppTheme.FontOpenMono" parent="AppTheme">
+        <item name="appFont">@font/openmono</item>
+    </style>
+
     <style name="TextMedium" parent="TextDefault">
         <item name="android:textSize">20sp</item>
     </style>

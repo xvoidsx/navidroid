@@ -194,6 +194,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
             R.id.fontCrimsonPro -> updateFont(Constants.Font.CRIMSONPRO)
             R.id.fontNotoSans -> updateFont(Constants.Font.NOTOSANS)
             R.id.fontJetBrainsMono -> updateFont(Constants.Font.JETBRAINSMONO)
+            R.id.fontOpenMono -> updateFont(Constants.Font.OPENMONO)
             R.id.textSizeValue -> binding.textSizesLayout.visibility = View.VISIBLE
             R.id.actionAccessibility -> openAccessibilityService()
             R.id.closeAccessibility -> toggleAccessibilityVisibility(false)
@@ -315,6 +316,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
         binding.fontCrimsonPro?.setOnClickListener(this)
         binding.fontNotoSans?.setOnClickListener(this)
         binding.fontJetBrainsMono?.setOnClickListener(this)
+        binding.fontOpenMono?.setOnClickListener(this)
 
         binding.maxApps0.setOnClickListener(this)
         binding.maxApps1.setOnClickListener(this)
@@ -649,6 +651,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
             Constants.Font.CRIMSONPRO -> getString(R.string.crimson_pro)
             Constants.Font.NOTOSANS -> getString(R.string.noto_sans)
             Constants.Font.JETBRAINSMONO -> getString(R.string.jetbrains_mono)
+            Constants.Font.OPENMONO -> getString(R.string.openmono)
             else -> getString(R.string.default_font)
         }
     }

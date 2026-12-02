@@ -72,6 +72,7 @@ class MainActivity : AppCompatActivity() {
             Constants.Font.CRIMSONPRO -> setTheme(R.style.AppTheme_FontCrimsonPro)
             Constants.Font.NOTOSANS -> setTheme(R.style.AppTheme_FontNotoSans)
             Constants.Font.JETBRAINSMONO -> setTheme(R.style.AppTheme_FontJetBrainsMono)
+            Constants.Font.OPENMONO -> setTheme(R.style.AppTheme_FontOpenMono)
             else -> setTheme(R.style.AppTheme_FontDefault)
         }
         if (isEinkDisplay()) prefs.appTheme = AppCompatDelegate.MODE_NIGHT_NO
